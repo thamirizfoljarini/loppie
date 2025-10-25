@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Loopie 🤖</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="styles/loopie.css" />
+</head>
+<body>
+  <div class="loopie-wrapper">
+    <div id="loopie" class="loopie-bot" role="button" tabindex="0">
+      <div class="loopie-speech" id="loopieSpeech" aria-live="polite"></div>
+      <div class="loopie-head" id="loopieHead">
+        <div class="eye-container">
+          <div class="loopie-eye"><div class="pupil"></div></div>
+          <div class="loopie-eye"><div class="pupil"></div></div>
+        </div>
+        <div class="blush left"></div>
+        <div class="blush right"></div>
+        <div class="smile" id="smile"></div>
+      </div>
+      <div class="loopie-body"></div>
+    </div>
+  </div>
+
+   <h1>Olá, eu sou o Loopie 🤖</h1>
+  <p>Me observa... eu também tô te observando 👀</p>
+
+  <script type="module" src="scripts/core.js"></script>
+</body>
+</html>
